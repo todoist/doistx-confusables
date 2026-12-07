@@ -86,7 +86,6 @@ fun KotlinMultiplatformExtension.configureCommonTargets() {
 }
 
 fun KotlinMultiplatformExtension.configureAppleTargets(hostOnly: Boolean = false) {
-    macosX64()
     macosArm64()
 
     if (!hostOnly) {
@@ -94,13 +93,10 @@ fun KotlinMultiplatformExtension.configureAppleTargets(hostOnly: Boolean = false
         iosArm64()
         iosSimulatorArm64()
 
-        watchosX64()
-        watchosArm32()
         watchosArm64()
         watchosDeviceArm64()
         watchosSimulatorArm64()
 
-        tvosX64()
         tvosArm64()
         tvosSimulatorArm64()
     }
